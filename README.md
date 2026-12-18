@@ -13,6 +13,7 @@ IconStrip lists your profiles and strip buttons, suggests an icon for each, and 
 UltraWorkSpace's project. Then you press **Deploy project** in UltraWorkSpace, as usual.
 
 <p align="center"><img src="screenshots/profiles.png" alt="IconStrip: your profiles as the bar shows them, with a Gradient card, its colors and the icon color"></p>
+<p align="center"><img src="screenshots/card-themes.png" alt="IconStrip's card theme gallery, each theme drawn with the profile's own icon"></p>
 
 More on the [IconStrip page](https://adducci-apps.vercel.app/iconstrip/).
 
