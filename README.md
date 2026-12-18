@@ -12,7 +12,9 @@ UltraWorkSpace gives a new profile a plain gray gradient, and its image picker o
 IconStrip lists your profiles and strip buttons, suggests an icon for each, and writes the ones you pick into
 UltraWorkSpace's project. Then you press **Deploy project** in UltraWorkSpace, as usual.
 
-<!-- screenshots -->
+<p align="center"><img src="screenshots/profiles.png" alt="IconStrip: your profiles as the bar shows them, with a Gradient card, its colors and the icon color"></p>
+
+More on the [IconStrip page](https://adducci-apps.vercel.app/iconstrip/).
 
 ## What it does
 
