@@ -57,8 +57,8 @@ Intelligence suggestions run on device.
 
 ## Support
 
-Something not working? **Help → Report a Problem** in the app, or email brian@adducci.us. Please include your macOS and
-UltraWorkSpace versions.
+Something not working? [Open an issue](https://github.com/Xactoblade/iconstrip/issues) with what you see and your macOS
+and UltraWorkSpace versions.
 
 ---
 
